@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/bhushannakhate/project-2/actions/workflows/ci.yml/badge.svg)](https://github.com/bhushannakhate/project-2/actions/workflows/ci.yml)
 
-Maintainable Express 5 API for the Pinboard Studio application. Firebase/Firestore APIs are mounted under `/api`.
+Maintainable Express 5 API for the AI Photo Studio application. Firebase/Firestore APIs are mounted under `/api`.
 
 ## Deployment
 
@@ -175,7 +175,7 @@ and rollback details.
 
 ## Project planning
 
-- [Pinboard Studio execution plan and rubric map](docs/Pinboard-Studio-Execution-Plan.pdf)
+- [AI Photo Studio execution plan and rubric map](docs/Pinboard-Studio-Execution-Plan.pdf)
 
 ## Requirements and startup
 
