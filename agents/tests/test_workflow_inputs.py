@@ -62,3 +62,4 @@ class WorkflowInputTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+# Verifies validation and normalization of inputs received by the agent workflow.

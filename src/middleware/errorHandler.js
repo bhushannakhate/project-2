@@ -46,3 +46,4 @@ export function errorHandler(error, request, response, next) {
 
   response.status(status).json({ error: { code, message } });
 }
+// Converts uncaught request errors into consistent JSON error responses.

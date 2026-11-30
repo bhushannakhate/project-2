@@ -29,3 +29,4 @@ export function validateMediaKind(request, _response, next) {
 
   next();
 }
+// Validates uploaded media metadata and size constraints before storage.

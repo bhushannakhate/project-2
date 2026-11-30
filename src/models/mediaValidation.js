@@ -61,3 +61,4 @@ export function validateMediaUpload(input, mediaKind) {
     },
   };
 }
+// Defines validation rules for media metadata and supported media formats.

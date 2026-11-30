@@ -7,7 +7,69 @@
     <option name="selectedModelId" value="ensemble" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="bcf41ccb-9264-4751-bed4-1c6ab1ca293c" name="Changes" comment="General debugging and firebase error correction" />
+    <list default="true" id="7fecdb80-82f0-444e-a690-3cad4a1934f8" name="Changes" comment="General debugging and firebase error correction and Google photos test.">
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/agents/pinboard_agents/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/agents/pinboard_agents/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/agents/pinboard_agents/agent.py" beforeDir="false" afterPath="$PROJECT_DIR$/agents/pinboard_agents/agent.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/agents/pinboard_agents/tools/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/agents/pinboard_agents/tools/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/agents/pinboard_agents/tools/gemini_client.py" beforeDir="false" afterPath="$PROJECT_DIR$/agents/pinboard_agents/tools/gemini_client.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/agents/pinboard_agents/tools/gemini_tools.py" beforeDir="false" afterPath="$PROJECT_DIR$/agents/pinboard_agents/tools/gemini_tools.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/agents/pinboard_agents/tools/media_tools.py" beforeDir="false" afterPath="$PROJECT_DIR$/agents/pinboard_agents/tools/media_tools.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/agents/pinboard_agents/tools/model_logging.py" beforeDir="false" afterPath="$PROJECT_DIR$/agents/pinboard_agents/tools/model_logging.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/agents/server.py" beforeDir="false" afterPath="$PROJECT_DIR$/agents/server.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/agents/tests/test_media_url_scope.py" beforeDir="false" afterPath="$PROJECT_DIR$/agents/tests/test_media_url_scope.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/agents/tests/test_model_logging.py" beforeDir="false" afterPath="$PROJECT_DIR$/agents/tests/test_model_logging.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/agents/tests/test_session_isolation.py" beforeDir="false" afterPath="$PROJECT_DIR$/agents/tests/test_session_isolation.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/agents/tests/test_workflow_inputs.py" beforeDir="false" afterPath="$PROJECT_DIR$/agents/tests/test_workflow_inputs.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/eslint.config.js" beforeDir="false" afterPath="$PROJECT_DIR$/eslint.config.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/checkFirebaseConfig.js" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/checkFirebaseConfig.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/app.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/config/cors.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/config/cors.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/config/env.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/config/env.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/config/firebase.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/config/firebase.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/controllers/agentWorkflowController.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/controllers/agentWorkflowController.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/controllers/firestoreController.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/controllers/firestoreController.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/middleware/asyncHandler.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/middleware/asyncHandler.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/middleware/errorHandler.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/middleware/errorHandler.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/middleware/notFound.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/middleware/notFound.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/middleware/requestId.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/middleware/requestId.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/middleware/requireAdminUser.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/middleware/requireAdminUser.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/middleware/requireFirebaseUser.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/middleware/requireFirebaseUser.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/middleware/validateAgentWorkflow.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/middleware/validateAgentWorkflow.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/middleware/validateBody.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/middleware/validateBody.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/middleware/validateCreation.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/middleware/validateCreation.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/middleware/validateCreationReview.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/middleware/validateCreationReview.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/middleware/validateMediaUpload.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/middleware/validateMediaUpload.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/middleware/validateTranscription.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/middleware/validateTranscription.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/models/creationValidation.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/models/creationValidation.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/models/imageValidation.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/models/imageValidation.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/models/mediaValidation.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/models/mediaValidation.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/routes/agentWorkflowRoutes.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/routes/agentWorkflowRoutes.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/routes/firestoreRoutes.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/routes/firestoreRoutes.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/server.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/server.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/services/adkAgentService.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/services/adkAgentService.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/services/adminAccessService.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/services/adminAccessService.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/services/analyticsService.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/services/analyticsService.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/services/cloudLoggingService.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/services/cloudLoggingService.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/services/firestoreService.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/services/firestoreService.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/services/googlePhotosService.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/services/googlePhotosService.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/services/mediaStorageService.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/services/mediaStorageService.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test/adminAccess.test.js" beforeDir="false" afterPath="$PROJECT_DIR$/test/adminAccess.test.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test/agentWorkflow.test.js" beforeDir="false" afterPath="$PROJECT_DIR$/test/agentWorkflow.test.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test/analyticsService.test.js" beforeDir="false" afterPath="$PROJECT_DIR$/test/analyticsService.test.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test/app.test.js" beforeDir="false" afterPath="$PROJECT_DIR$/test/app.test.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test/cloudLoggingService.test.js" beforeDir="false" afterPath="$PROJECT_DIR$/test/cloudLoggingService.test.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test/creationReviewValidation.test.js" beforeDir="false" afterPath="$PROJECT_DIR$/test/creationReviewValidation.test.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test/creationValidation.test.js" beforeDir="false" afterPath="$PROJECT_DIR$/test/creationValidation.test.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test/env.test.js" beforeDir="false" afterPath="$PROJECT_DIR$/test/env.test.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test/firestore.integration.test.js" beforeDir="false" afterPath="$PROJECT_DIR$/test/firestore.integration.test.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test/googlePhotosService.test.js" beforeDir="false" afterPath="$PROJECT_DIR$/test/googlePhotosService.test.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test/imageValidation.test.js" beforeDir="false" afterPath="$PROJECT_DIR$/test/imageValidation.test.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test/mediaStorageService.test.js" beforeDir="false" afterPath="$PROJECT_DIR$/test/mediaStorageService.test.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test/mediaValidation.test.js" beforeDir="false" afterPath="$PROJECT_DIR$/test/mediaValidation.test.js" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -15,7 +77,7 @@
   </component>
   <component name="CopilotPersistence">
     <persistenceIdMap>
-      <entry key="_C:/Users/ironl/WebstormProjects/project-2mongo" value="3LnQ9n5ZHbbnM6UlBFANYBcPoHM" />
+      <entry key="_C:/Users/ironl/WebstormProjects/project-2mongo" value="3MZIZvQBlwPmKKwSSJA9igtYTTO" />
     </persistenceIdMap>
   </component>
   <component name="Git.Settings">
@@ -38,17 +100,79 @@
     &quot;accountId&quot;: &quot;42451c08-b924-4e6e-8545-c094dc64818d&quot;
   }
 }</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000004735434034" />
+      <entry key="MS500" value="1.0543340350056263" />
+      <entry key="S2" value="1.4828008094537624" />
+      <entry key="S5" value="1.7473210164449804" />
+      <entry key="S10" value="1.8644773082302277" />
+      <entry key="S30" value="1.9526159876979783" />
+      <entry key="S60" value="1.9760350436025222" />
+      <entry key="M2" value="2.004766400304615" />
+      <entry key="M5" value="3.382376971376432" />
+      <entry key="M10" value="9.96873541851402" />
+      <entry key="M15" value="19.261359593059083" />
+      <entry key="M30" value="70.014958274631" />
+      <entry key="H1" value="232.06770403496142" />
+      <entry key="H2" value="496.93759419682084" />
+      <entry key="H4" value="753.348633509741" />
+      <entry key="D1" value="1082.668255835668" />
+      <entry key="W1" value="1153.6770561662418" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="1.069475043468027E-114" />
+      <entry key="S60" value="1.0341542648309384E-57" />
+      <entry key="M2" value="3.215826899618372E-29" />
+      <entry key="M5" value="4.00790173892862E-12" />
+      <entry key="M10" value="2.001974460108974E-6" />
+      <entry key="M15" value="1.5884456334929739E-4" />
+      <entry key="M30" value="0.012603355241732095" />
+      <entry key="H1" value="0.11226466604293753" />
+      <entry key="H2" value="0.33505919781873744" />
+      <entry key="H4" value="0.578842982006978" />
+      <entry key="D1" value="0.9129075427206885" />
+      <entry key="W1" value="0.9870671190954736" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9659367863376223" />
+      <entry key="MS500" value="1.0470512178479365" />
+      <entry key="S2" value="1.4802335364677142" />
+      <entry key="S5" value="1.746110285464756" />
+      <entry key="S10" value="1.863831241596802" />
+      <entry key="S30" value="1.9523904256827704" />
+      <entry key="S60" value="1.975920906452209" />
+      <entry key="M2" value="2.0047083941841084" />
+      <entry key="M5" value="3.3823341374307163" />
+      <entry key="M10" value="9.96866598246742" />
+      <entry key="M15" value="19.261411130125868" />
+      <entry key="M30" value="70.027214724135" />
+      <entry key="H1" value="232.1791000259293" />
+      <entry key="H2" value="497.2715435434172" />
+      <entry key="H4" value="753.9265683949891" />
+      <entry key="D1" value="1083.5809330228658" />
+      <entry key="W1" value="1154.6640878928372" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
-  &quot;associatedIndex&quot;: 2,
-  &quot;fromUser&quot;: false
+  &quot;associatedIndex&quot;: 7
 }</component>
-  <component name="ProjectId" id="3LlE4xuHd4ZYwpDjNXngMRpOMoh" />
+  <component name="ProjectId" id="3MZIZK3qfGF5C0pdFXg4ddXQyQo" />
   <component name="ProjectSessionTemplates">
     <option name="panelTemplate">
       <template>
         <option name="ensembleEnabled" value="true" />
         <option name="ensembleTierId" value="balance" />
-        <option name="modeId" value="Agent" />
+        <option name="modeId" value="Ask" />
         <option name="model">
           <model>
             <option name="modelType" value="builtin_id" />
@@ -65,136 +189,59 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "copilot.chat.legacySessionMetadata.migrated": "true",
-    "git-widget-placeholder": "#40 on feature/GoogleADKSetupReal",
-    "ignore.virus.scanning.warn.message": "true",
-    "javascript.preferred.runtime.type.id": "node",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "preferences.pluginManager"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settings.ide.settings.web.browsers&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-WS-262.10968.77" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-WS-263.7307.348" />
       </set>
     </attachedChunks>
   </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="bcf41ccb-9264-4751-bed4-1c6ab1ca293c" name="Changes" comment="" />
-      <created>1794020066337</created>
+      <changelist id="7fecdb80-82f0-444e-a690-3cad4a1934f8" name="Changes" comment="General debugging and firebase error correction and Google photos test." />
+      <created>1795551716960</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1794020066337</updated>
-      <workItem from="1794020067338" duration="109000" />
-      <workItem from="1794021973148" duration="1790000" />
-      <workItem from="1794086965862" duration="213000" />
-      <workItem from="1794087198242" duration="1739000" />
-      <workItem from="1794103202794" duration="1844000" />
-      <workItem from="1794160730223" duration="4121000" />
-      <workItem from="1794262688314" duration="1274000" />
-      <workItem from="1794265386937" duration="6000" />
-      <workItem from="1794266916825" duration="29000" />
-      <workItem from="1794267461194" duration="286000" />
-      <workItem from="1794274416981" duration="44000" />
-      <workItem from="1794606131335" duration="36000" />
-      <workItem from="1794606203677" duration="380000" />
-      <workItem from="1794674815057" duration="230000" />
-      <workItem from="1794690878529" duration="14107000" />
-      <workItem from="1794868753814" duration="48000" />
-      <workItem from="1794868815244" duration="3829000" />
-      <workItem from="1794879672973" duration="1234000" />
-      <workItem from="1794934696495" duration="824000" />
-      <workItem from="1794936425926" duration="2272000" />
-      <workItem from="1795109531276" duration="1192000" />
-      <workItem from="1795112666633" duration="1777000" />
-      <workItem from="1795309762753" duration="2428000" />
-      <workItem from="1795312292600" duration="5373000" />
+      <updated>1795551716960</updated>
+      <workItem from="1795551718093" duration="1462000" />
+      <workItem from="1795553674062" duration="45000" />
+      <workItem from="1795553786854" duration="4355000" />
+      <workItem from="1795558505351" duration="526000" />
+      <workItem from="1795559059381" duration="907000" />
+      <workItem from="1795559983723" duration="3059000" />
+      <workItem from="1795563179206" duration="399000" />
+      <workItem from="1795563630030" duration="46000" />
+      <workItem from="1795563779796" duration="978000" />
+      <workItem from="1795565815946" duration="7055000" />
+      <workItem from="1795580627344" duration="200000" />
+      <workItem from="1795636257372" duration="2832000" />
+      <workItem from="1795639116906" duration="4830000" />
+      <workItem from="1795923600596" duration="1079000" />
+      <workItem from="1795971550909" duration="411000" />
+      <workItem from="1795986852404" duration="2439000" />
     </task>
-    <task id="LOCAL-00001" summary="General Agent tuning, fixed a bug where agents would only take audio instructions instead of text instructions.">
-      <option name="closed" value="true" />
-      <created>1795114348028</created>
-      <option name="number" value="00001" />
-      <option name="presentableId" value="LOCAL-00001" />
-      <option name="project" value="LOCAL" />
-      <updated>1795114348028</updated>
-    </task>
-    <task id="LOCAL-00002" summary="General Agent tuning, fixed a bug where agents would only take audio instructions instead of text instructions.">
-      <option name="closed" value="true" />
-      <created>1795313733437</created>
-      <option name="number" value="00002" />
-      <option name="presentableId" value="LOCAL-00002" />
-      <option name="project" value="LOCAL" />
-      <updated>1795313733437</updated>
-    </task>
-    <task id="LOCAL-00003" summary="General Agent tuning, fixed a bug where agents would only take audio instructions instead of text instructions.">
-      <option name="closed" value="true" />
-      <created>1795313907799</created>
-      <option name="number" value="00003" />
-      <option name="presentableId" value="LOCAL-00003" />
-      <option name="project" value="LOCAL" />
-      <updated>1795313907799</updated>
-    </task>
-    <task id="LOCAL-00004" summary="Fixed linting error.">
-      <option name="closed" value="true" />
-      <created>1795314278756</created>
-      <option name="number" value="00004" />
-      <option name="presentableId" value="LOCAL-00004" />
-      <option name="project" value="LOCAL" />
-      <updated>1795314278756</updated>
-    </task>
-    <task id="LOCAL-00005" summary="Fixed linting error.">
-      <option name="closed" value="true" />
-      <created>1795314294435</created>
-      <option name="number" value="00005" />
-      <option name="presentableId" value="LOCAL-00005" />
-      <option name="project" value="LOCAL" />
-      <updated>1795314294435</updated>
-    </task>
-    <task id="LOCAL-00006" summary="Removed and and ALL instances of MongoDB development from a previous lab/exercise.">
-      <option name="closed" value="true" />
-      <created>1795318766163</created>
-      <option name="number" value="00006" />
-      <option name="presentableId" value="LOCAL-00006" />
-      <option name="project" value="LOCAL" />
-      <updated>1795318766163</updated>
-    </task>
-    <task id="LOCAL-00007" summary="General debugging and firebase error correction">
-      <option name="closed" value="true" />
-      <created>1795319475323</created>
-      <option name="number" value="00007" />
-      <option name="presentableId" value="LOCAL-00007" />
-      <option name="project" value="LOCAL" />
-      <updated>1795319475323</updated>
-    </task>
-    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
-  </component>
-  <component name="UnknownFeatures">
-    <option featureType="com.intellij.fileTypeFactory" implementationName=".env" />
-  </component>
-  <component name="VcsManagerConfiguration">
-    <MESSAGE value="General Agent tuning, fixed a bug where agents would only take audio instructions instead of text instructions." />
-    <MESSAGE value="Fixed linting error." />
-    <MESSAGE value="Removed and and ALL instances of MongoDB development from a previous lab/exercise." />
-    <MESSAGE value="General debugging and firebase error correction" />
-    <option name="LAST_COMMIT_MESSAGE" value="General debugging and firebase error correction" />
   </component>
 </project>

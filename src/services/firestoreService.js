@@ -189,3 +189,4 @@ export function deleteCreation(firestore, userId, creationId) {
       updatedAt: FieldValue.serverTimestamp(),
     });
 }
+// Encapsulates Firestore reads, writes, queries, and ownership checks.

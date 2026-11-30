@@ -45,3 +45,4 @@ class MediaUrlScopeTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+# Verifies that agent media URLs remain restricted to the requesting workflow.

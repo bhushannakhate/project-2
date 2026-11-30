@@ -58,3 +58,4 @@ export function validateCreationReview(request, _response, next) {
   request.reviewInstruction = instruction;
   next();
 }
+// Validates review and revision payloads for generated creations.

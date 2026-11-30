@@ -76,3 +76,4 @@ test("validates the Firebase credential profile", () => {
     /FIREBASE_CREDENTIAL_PROFILE must be either bhushan or ryan/,
   );
 });
+// Verifies environment parsing and required configuration safeguards.

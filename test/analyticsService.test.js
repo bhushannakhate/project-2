@@ -102,3 +102,4 @@ test("does not let GA4 delivery errors fail the API workflow", async () => {
     console.warn = originalWarn;
   }
 });
+// Verifies analytics event validation and persistence behavior.

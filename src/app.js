@@ -95,3 +95,4 @@ export function createApp({
   app.use(errorHandler);
   return app;
 }
+// Builds the Express application, middleware stack, and API route registry.

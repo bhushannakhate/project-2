@@ -58,3 +58,4 @@ if (credentials.project_id && credentials.project_id !== projectId) {
 console.log(
   `Firebase configuration is ready for project ${projectId} as ${profile}.`,
 );
+// Checks Firebase configuration files for required, internally consistent settings.

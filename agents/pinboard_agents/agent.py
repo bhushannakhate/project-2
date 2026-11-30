@@ -103,3 +103,4 @@ root_agent = SequentialAgent(
         publishing_agent,
     ],
 )
+# Defines the primary agent and its workflow orchestration entry points.

@@ -190,8 +190,11 @@ async function archivePreviousOutputMedia(bucket, userId, creationId, media) {
 }
 
 export async function postAgentWorkflow(request, response, config) {
+  // The request ID correlates API logs, dependency logs, and the client response.
   const requestId = randomUUID();
   const workflowStartedAt = Date.now();
+  // GA4 identifiers are optional browser metadata; they are never used for auth
+  // and are validated again by the analytics service before transmission.
   const analyticsContext = {
     clientId: request.get("x-ga-client-id"),
     sessionId: request.get("x-ga-session-id"),
@@ -359,6 +362,8 @@ export async function postAgentWorkflow(request, response, config) {
         workflowId,
       }),
     );
+    // Completion telemetry records outcome and timing only, not prompts, images,
+    // transcripts, or generated media.
     await sendAnalyticsEvent(config, analyticsContext, "agent_workflow", {
       workflow_status: "completed",
       duration_ms: Date.now() - workflowStartedAt,
@@ -366,6 +371,8 @@ export async function postAgentWorkflow(request, response, config) {
     });
     response.json({ creation: updatedCreation, workflowId, requestId, media });
   } catch (error) {
+    // Failure telemetry is best-effort and intentionally excludes error contents,
+    // which may contain user or provider data.
     await sendAnalyticsEvent(config, analyticsContext, "agent_workflow", {
       workflow_status: "failed",
       duration_ms: Date.now() - workflowStartedAt,
@@ -594,3 +601,4 @@ export async function postCreationReview(request, response) {
   const updatedCreation = await getCreation(firestore, userId, creationId);
   response.json({ creation: updatedCreation });
 }
+// Handles authenticated agent-workflow requests and returns normalized API responses.

@@ -441,3 +441,4 @@ async def transcribe_audio(request_data: TranscriptionRequest) -> JSONResponse:
             status_code=502,
             detail=f"Audio transcription {request_data.request_id} could not be completed.",
         ) from None
+# Starts the Python service that exposes the agent workflow endpoint.

@@ -73,3 +73,4 @@ class ModelLoggingTests(unittest.IsolatedAsyncioTestCase):
 
 if __name__ == "__main__":
     unittest.main()
+# Verifies model request logging and its recorded metadata.

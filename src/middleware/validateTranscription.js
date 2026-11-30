@@ -44,3 +44,4 @@ export function validateTranscriptionRequest(request, _response, next) {
   }
   next();
 }
+// Validates transcription input before it is submitted to the agent workflow.

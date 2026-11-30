@@ -27,3 +27,4 @@ export function validateCreationQuery(request, _response, next) {
   request.creationQuery = result.query;
   next();
 }
+// Validates creation payloads before they are persisted or processed.

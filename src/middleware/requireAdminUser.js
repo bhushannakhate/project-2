@@ -10,3 +10,4 @@ export function createRequireAdminUser(adminEmails) {
     next();
   });
 }
+// Allows a request to continue only when its authenticated Firebase user is an administrator.

@@ -174,3 +174,4 @@ function isValidQueryDate(value) {
     date.getUTCDate() === Number(value.slice(8, 10))
   );
 }
+// Defines validation rules for creation metadata and user instructions.

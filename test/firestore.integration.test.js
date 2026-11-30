@@ -463,3 +463,4 @@ test(
     }
   },
 );
+// Verifies Firestore persistence behavior against the configured test environment.

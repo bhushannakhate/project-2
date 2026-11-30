@@ -66,3 +66,4 @@ test("source image policy is explicit and bounded", () => {
   assert.equal(MAX_IMAGE_DIMENSION, 10_000);
   assert.equal(MAX_IMAGE_PIXELS, 40_000_000);
 });
+// Verifies media metadata validation and rejection behavior.

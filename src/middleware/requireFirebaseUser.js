@@ -26,3 +26,4 @@ export const requireFirebaseUser = asyncHandler(
     next();
   },
 );
+// Verifies the Firebase bearer token and attaches the authenticated user to the request.

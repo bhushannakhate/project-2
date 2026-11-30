@@ -933,3 +933,4 @@ test("Picker import rejects untrusted Google media hosts and cleans its session"
   );
   assert.equal(firestore.documents.has(pickerPath(sessionId)), false);
 });
+// Verifies Google Photos authorization, picker, and import service behavior.

@@ -22,3 +22,4 @@ if (
     process.exitCode = 1;
   });
 }
+// Starts the HTTP server and binds the application to the configured port.

@@ -478,3 +478,4 @@ export async function postGooglePhotosSave(request, response) {
     throw error;
   }
 }
+// Handles HTTP operations for reading and managing user-owned Firestore creations.

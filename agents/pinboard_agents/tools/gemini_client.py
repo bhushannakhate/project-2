@@ -19,3 +19,4 @@ async def gemini_async_client() -> AsyncIterator[Any]:
     finally:
         await async_client.aclose()
         client.close()
+# Configures the Gemini client used for model requests by agent tools.

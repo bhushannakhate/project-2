@@ -199,3 +199,4 @@ test("successful ADK calls record their status and duration", async () => {
   assert.equal(loggedCalls[0].requestId, "request-123");
   assert.equal(Number.isInteger(loggedCalls[0].durationMs), true);
 });
+// Verifies backend agent-workflow validation and service integration behavior.

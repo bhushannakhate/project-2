@@ -173,3 +173,4 @@ router.get(
 );
 
 export default router;
+// Declares protected routes for creation and media resources stored in Firestore.

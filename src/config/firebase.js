@@ -62,3 +62,4 @@ export function getFirebase(config = loadConfig()) {
     bucket: getStorage().bucket(config.mediaStorageBucket),
   };
 }
+// Initializes Firebase Admin services used for authentication, storage, and Firestore.

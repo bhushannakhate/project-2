@@ -13,3 +13,4 @@ export function isAdminUser(user, adminEmails) {
     normalizedAdminEmails.includes(email.trim().toLowerCase())
   );
 }
+// Resolves administrator permissions for authenticated Firebase users.

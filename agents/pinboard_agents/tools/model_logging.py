@@ -64,3 +64,4 @@ async def generate_content_with_logging(
         payload["outcome"] = outcome
         payload["durationMs"] = round((time.perf_counter() - started_at) * 1000)
         await _write_model_log(payload)
+# Records model requests and outcomes for auditing and operational monitoring.

@@ -20,3 +20,4 @@ export default [
     },
   },
 ];
+// Defines the shared ESLint rules and ignored paths for the backend project.

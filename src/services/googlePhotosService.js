@@ -1360,3 +1360,4 @@ export async function importGooglePhotosPickerItem(
   if (importError) throw importError;
   return importedMedia;
 }
+// Manages server-side Google Photos authorization, picker sessions, and media imports.

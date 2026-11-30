@@ -19,3 +19,4 @@ export function createCorsMiddleware(allowedOrigins) {
     },
   });
 }
+// Creates the CORS policy that controls which frontend origins may call the API.

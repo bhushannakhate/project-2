@@ -197,3 +197,4 @@ test("media download URLs request attachment disposition when downloading", asyn
     'attachment; filename="test-creation-sourceImage.png"',
   );
 });
+// Verifies scoped media storage operations and cleanup behavior.

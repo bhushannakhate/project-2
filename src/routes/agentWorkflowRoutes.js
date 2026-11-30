@@ -18,3 +18,4 @@ export function createAgentWorkflowRoutes(config) {
 
   return router;
 }
+// Declares protected routes for transcription, agent execution, review, and persistence.

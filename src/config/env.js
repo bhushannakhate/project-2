@@ -58,3 +58,4 @@ export function loadConfig(env = process.env) {
     ga4ApiSecret: env.GA4_API_SECRET || "",
   };
 }
+// Loads, validates, and exposes environment configuration required by the backend.

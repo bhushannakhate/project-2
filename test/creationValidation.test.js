@@ -132,3 +132,4 @@ test("creation list query validates limits, filters, and cursors", () => {
     'Query parameter "unknown" is not supported.',
   );
 });
+// Verifies validation rules for creation metadata and instructions.

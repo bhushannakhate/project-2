@@ -59,6 +59,8 @@ export async function invokeAdkWorkflow(config, workflow, dependencies = {}) {
   const serviceUrl = getAdkServiceUrl(config);
   const endpoint = `${serviceUrl}/workflows`;
   const fetchImpl = dependencies.fetchImpl || fetch;
+  // Use the production Cloud Logging adapter by default while allowing tests to
+  // inject a spy or alternate sink without changing workflow behavior.
   const logApiCall = dependencies.logApiCall || logExternalApiCall;
   const startedAt = Date.now();
   let outcome = "failure";
@@ -126,6 +128,8 @@ export async function invokeAdkTranscription(
   const serviceUrl = getAdkServiceUrl(config);
   const endpoint = `${serviceUrl}/transcriptions`;
   const fetchImpl = dependencies.fetchImpl || fetch;
+  // Keep transcription calls observable through the same structured dependency
+  // log used by image workflows, including duration and provider outcome.
   const logApiCall = dependencies.logApiCall || logExternalApiCall;
   const startedAt = Date.now();
   let outcome = "failure";
@@ -184,3 +188,4 @@ export async function invokeAdkTranscription(
     });
   }
 }
+// Invokes the agent development kit and normalizes its workflow results.

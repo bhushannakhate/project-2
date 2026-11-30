@@ -347,3 +347,4 @@ export async function deleteCreationMedia(
   }
   await Promise.all(sessions.docs.map((document) => document.ref.delete()));
 }
+// Uploads, scopes, reads, and deletes user-owned media in cloud storage.

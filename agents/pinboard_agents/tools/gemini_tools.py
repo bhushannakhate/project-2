@@ -320,3 +320,4 @@ async def prepare_publication(
         "prepared": True,
         "revision_count": review.get("revision_count", 0),
     }
+# Provides Gemini-backed image and text operations to the agent.

@@ -18,3 +18,4 @@ export function validateBody(request, _response, next) {
 
   next();
 }
+// Applies a supplied validator to request bodies before controller execution.

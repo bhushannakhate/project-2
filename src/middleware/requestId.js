@@ -10,3 +10,4 @@ export function requestId(request, response, next) {
   response.setHeader("X-Request-Id", id);
   next();
 }
+// Assigns or preserves a request identifier for tracing logs across services.

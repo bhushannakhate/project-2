@@ -70,3 +70,4 @@ class ResourceExhaustionTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+# Verifies that separate agent sessions cannot access one another's state.

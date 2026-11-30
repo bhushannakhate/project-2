@@ -47,3 +47,4 @@ test("writes a structured external API event to Cloud Logging", async () => {
     requestId: "request-123",
   });
 });
+// Verifies structured cloud logging behavior and failure handling.

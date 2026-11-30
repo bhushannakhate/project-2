@@ -164,3 +164,4 @@ async def transcribe_user_audio(tool_context: ToolContext) -> dict[str, object]:
     tool_context.state["audio_transcript"] = result["transcription"]
     tool_context.state["audio_confidence"] = result["confidence"]
     return result
+# Provides secure media retrieval and transformation helpers for the agent.

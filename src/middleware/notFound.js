@@ -9,3 +9,4 @@ export function notFound(request, _response, next) {
     ),
   );
 }
+// Returns a consistent response when no registered route matches a request.

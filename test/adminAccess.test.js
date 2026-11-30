@@ -75,3 +75,4 @@ test("admin middleware permits a verified allowlisted email", async () => {
 
   assert.equal(nextCalled, true);
 });
+// Verifies administrator authorization behavior for protected backend routes.

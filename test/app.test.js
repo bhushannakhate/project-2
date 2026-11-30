@@ -227,3 +227,4 @@ test("unexpected server errors remain redacted", () => {
     },
   });
 });
+// Verifies application middleware, routing, and error responses.

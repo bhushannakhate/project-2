@@ -100,3 +100,4 @@ test("image validation rejects oversized byte buffers", async () => {
     /do not match/,
   );
 });
+// Verifies supported image types, dimensions, and size limits.

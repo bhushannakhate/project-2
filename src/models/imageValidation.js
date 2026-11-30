@@ -102,3 +102,4 @@ export async function normalizeImageBuffer(buffer, contentType) {
     height: normalized.info.height,
   };
 }
+// Defines validation rules for image type, dimensions, and upload size.
